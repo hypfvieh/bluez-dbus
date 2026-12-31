@@ -1,4 +1,4 @@
-# bluez-dbus [![Maven Central](https://img.shields.io/maven-central/v/com.github.hypfvieh/bluez-dbus?color=%2300AA00)](https://maven-badges.herokuapp.com/maven-central/com.github.hypfvieh/bluez-dbus)
+# bluez-dbus [![Maven Central](https://img.shields.io/maven-central/v/com.github.hypfvieh/bluez-dbus?color=%2300AA00)](https://central.sonatype.com/artifact/com.github.hypfvieh/bluez-dbus)
 
 This project was inspired by [tinyb](https://github.com/intel-iot-devkit/tinyb),
 but does not require any wrapper library as it is based on a newer version of dbus-java which supports multiple unix socket implementations such as
